@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "protea-backends"
+abstract: >-
+  Protein language model embedding backends of PROTEA (PROtein functional
+  Embedding-based Annotation): adapters for ESM-2, ESM C, ProtT5 and ProstT5, Ankh and
+  ProtST behind the contract's embedding backend, discovered through entry points.
+authors:
+  - family-names: "Pérez Canales"
+    given-names: "Francisco Miguel"
+    orcid: "https://orcid.org/0009-0008-6422-2303"
+repository-code: "https://github.com/frapercan/protea-backends"
+url: "https://protea-backends.readthedocs.io"
+license: Unlicense
+keywords:
+  - "protein language models"
+  - "embeddings"
+  - "ESM-2"
+  - "ProtT5"
+  - "Ankh"
