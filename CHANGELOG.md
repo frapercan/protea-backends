@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The `protea-contracts` pin moves to release 2.0.0 (protea-contracts #58), whose
+  feature schema gains the source families of the trees over the sources and whose
+  search space gains `whiten_above_storage_noise`. Nothing in this package reads
+  the schema or constructs the predict payloads.
+- One version string: `pyproject.toml` holds it, `__version__` and the
+  documentation read it from the installed distribution, and a test checks the
+  changelog's newest release entry against it.
 - Refactored the per-backend residue-pooling and layer-aggregation code
   into shared helpers in `protea_backends._chunk_helpers`
   (`pool_residues`, `stack_and_aggregate`, `aggregate_layers`), removing
@@ -18,6 +25,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- The package metadata names its homepage, repository, documentation, changelog
+  and issue tracker.
 - Sphinx documentation pages: a quickstart, a backend-contract reference,
   and a consolidated API page. The toctree now reads quickstart, contract,
   backends, contributing, api.

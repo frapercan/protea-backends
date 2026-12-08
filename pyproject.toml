@@ -9,6 +9,9 @@ description = "Protein language model embedding backends for the PROTEA stack: E
 authors = ["Francisco Miguel Pérez Canales <frapercan1@alum.us.es>"]
 license = "Unlicense"
 readme = "README.md"
+homepage = "https://github.com/frapercan/protea-backends"
+repository = "https://github.com/frapercan/protea-backends"
+documentation = "https://protea-backends.readthedocs.io"
 packages = [{ include = "protea_backends", from = "src" }]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -20,9 +23,13 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Bio-Informatics",
 ]
 
+[tool.poetry.urls]
+Changelog = "https://github.com/frapercan/protea-backends/blob/develop/CHANGELOG.md"
+Issues = "https://github.com/frapercan/protea-backends/issues"
+
 [tool.poetry.dependencies]
 python = ">=3.12,<4.0"
-"protea-contracts" = { git = "https://github.com/frapercan/protea-contracts.git", rev = "90627e7813b2c6bbe328c64eda52933807e7c315" }
+"protea-contracts" = { git = "https://github.com/frapercan/protea-contracts.git", rev = "1c9461474aebf6d065628b4ebe867e0b911b0d8b" }
 numpy = ">=1.24"
 # pyarrow arrives through protea-contracts (>=14). Without a lock every CI run resolved the
 # newest release, and on 2026-11-03 that was 26.0.1, whose only wheel was for CPython 3.11: build,
