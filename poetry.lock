@@ -2745,8 +2745,8 @@ pydantic = ">=2.5"
 [package.source]
 type = "git"
 url = "https://github.com/frapercan/protea-contracts.git"
-reference = "1c9461474aebf6d065628b4ebe867e0b911b0d8b"
-resolved_reference = "1c9461474aebf6d065628b4ebe867e0b911b0d8b"
+reference = "9cd4acbd3f9a6106c002a904dfa1466b1d278380"
+resolved_reference = "9cd4acbd3f9a6106c002a904dfa1466b1d278380"
 
 [[package]]
 name = "psutil"
@@ -4520,4 +4520,4 @@ t5 = ["sentencepiece", "torch", "transformers"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<4.0"
-content-hash = "d5ad4458c17246109b7ba403d97d4cffe267363f43f92452212400c344b6858b"
+content-hash = "53ca1038628d2fa93354d6eb7f88d09d689968088807b32af6ecb8f6bc7dc9b4"

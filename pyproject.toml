@@ -29,7 +29,7 @@ Issues = "https://github.com/frapercan/protea-backends/issues"
 
 [tool.poetry.dependencies]
 python = ">=3.12,<4.0"
-"protea-contracts" = { git = "https://github.com/frapercan/protea-contracts.git", rev = "1c9461474aebf6d065628b4ebe867e0b911b0d8b" }
+"protea-contracts" = { git = "https://github.com/frapercan/protea-contracts.git", rev = "9cd4acbd3f9a6106c002a904dfa1466b1d278380" }
 numpy = ">=1.24"
 # pyarrow arrives through protea-contracts (>=14). Without a lock every CI run resolved the
 # newest release, and on 2026-11-03 that was 26.0.1, whose only wheel was for CPython 3.11: build,
